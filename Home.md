@@ -14,4 +14,4 @@
 
 ## The end product or goal.
 
-It will become an applicaton on Apple's app store. People can use it to better keep track of their trips.
+- It will become an applicaton on Apple's app store. People can use it to better keep track of their trips.
