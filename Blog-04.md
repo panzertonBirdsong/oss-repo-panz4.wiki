@@ -1,0 +1,1 @@
+This week, I basically spent time on issue: MongoDB license conflict #28. I evaluated the difference between Server Side Public License (SSPL) and MIT license. 
